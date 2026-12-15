@@ -1,0 +1,5 @@
+regex
+streamlit
+tiktoken
+pandas
+pytest
